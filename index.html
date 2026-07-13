@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="מערכת ניהול מנדפים - אוראל מנדפים">
+    <title>אוראל מנדפים | מערכת ניהול</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;700&family=Rubik:wght@500;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50 font-['Assistant'] text-slate-800">
+    <main id="app" class="min-h-screen flex flex-col items-center justify-center p-4">
+        <!-- Login Screen -->
+        <section id="login-screen" class="w-full max-w-md bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+            <h1 class="text-2xl font-['Rubik'] font-bold text-slate-800 mb-6 text-center">אוראל מנדפים</h1>
+            <label for="password" class="sr-only">סיסמת אדמין</label>
+            <input type="password" id="password" placeholder="סיסמת אדמין (123123)" class="w-full p-3 mb-4 border rounded-lg focus:ring-2 focus:ring-orange-500 outline-none">
+            <button onclick="auth.login()" class="w-full bg-slate-800 text-white py-3 rounded-lg font-bold hover:bg-orange-600 transition-all focus:ring-4 focus:ring-orange-200">כניסה למערכת</button>
+        </section>
+
+        <!-- Admin Dashboard -->
+        <section id="admin-dashboard" class="hidden w-full max-w-2xl">
+            <header class="flex justify-between items-center mb-6">
+                <h2 class="text-xl font-['Rubik'] font-bold">שלום, אוראל</h2>
+                <button onclick="auth.logout()" class="text-sm text-red-500 hover:text-red-700 underline">יציאה</button>
+            </header>
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                <h3 class="font-bold mb-4">ניהול לקוחות</h3>
+                <div id="client-list" class="space-y-2"></div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
