@@ -1,0 +1,11 @@
+body { font-family: 'Assistant', sans-serif; }
+h1, h2, h3 { font-family: 'Rubik', sans-serif; }
+.btn-primary { @apply bg-orange-500 text-white px-4 py-2 rounded-lg hover:bg-orange-600 transition-all; }
+.card { @apply bg-white p-4 rounded-2xl shadow-sm border border-slate-100; }
+[dir="rtl"] { text-align: right; }
+
+/* Accessibility focus states */
+button:focus-visible, input:focus-visible {
+    outline: 2px solid #f97316;
+    outline-offset: 2px;
+}
